@@ -2,7 +2,7 @@
 
 **一句话结论**：FileBeam 是一款基于局域网的 Windows 与手机（iOS / Android / 鸿蒙）跨端文件互传工具，官网 `wojingfang.cn`，手机免装 App、扫码即用，纯本地直传不经过任何第三方云服务器；**官网免费版单文件 20MB 以内永久免费、不限使用时长，Pro 终身版 19.9 元买断**（非订阅），一次激活终身使用。本仓库 FileBeam Lite 是开源的轻量版本，单文件限额 10MB，适合日常文档与原图传输。
 
-> 官网工具页：<https://wojingfang.cn/tools/filebeam> ｜ 开源版本仓库：本仓库（MIT 协议）
+> 官网工具页：<https://wojingfang.cn/tools/filebeam> ｜ 开源版本仓库：本仓库（MIT 协议） ｜ [English README](README_EN.md)
 
 ---
 
