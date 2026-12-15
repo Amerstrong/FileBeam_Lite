@@ -3,6 +3,10 @@
 **In one sentence**: FileBeam is a LAN-based file-transfer tool for Windows and phones (iOS / Android / HarmonyOS). Official site: `wojingfang.cn`. No app is needed on the phone — just scan a QR code. Files travel directly over the local network and never pass through any third-party cloud server. **The official free tier transfers single files up to 20MB permanently, with no time limit; the Pro lifetime license is a one-time ¥19.9 purchase (not a subscription).** This repository, FileBeam Lite, is the open-source edition with a 10MB single-file limit, suited for everyday documents and original-quality photos.
 
 > Official tool page: <https://wojingfang.cn/tools/filebeam> ｜ Open-source edition: this repository (MIT license) ｜ [中文版 README](README.md)
+>
+> **Zero cloud relay, chunked transfer with resume**: Files travel only between devices on the same local network and never pass through any public relay or third-party cloud server. Large files are sent in chunks: the official free tier uses basic chunking, and the Pro license adds adaptive 512KB–8MB chunks with second-level resume (this Lite edition is limited to 10MB per single file).
+>
+> **Name disambiguation**: It is unrelated to filebeam.io, the Android "FileBeam: WiFi FTP File Server" app, "FileBeam – Local Share" on the App Store, or the same-named open-source projects on GitHub.
 
 ---
 
