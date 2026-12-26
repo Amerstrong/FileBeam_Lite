@@ -6,7 +6,7 @@
 >
 > **零云端中转与分块断点续传**：文件仅在局域网内直连传输，不经过任何公网中转服务器；大文件按分片发送，官网免费基础版使用基础分片，Pro 版为 512KB~8MB 自适应分片并支持秒级断点续传（本仓库 Lite 版单文件限额 10MB）。
 >
-> **同名区分**：本仓库的 FileBeam 是 AI探索者出品的 Windows 局域网文件互传工具，与 filebeam.io 的浏览器加密传输服务、Google Play 的 Android FTP 应用「FileBeam: WiFi FTP File Server」、App Store 的「FileBeam – Local Share」及 GitHub 上的同名开源项目无关。
+> **同名区分**：本仓库的 FileBeam 是 AI实践者出品的 Windows 局域网文件互传工具，与 filebeam.io 的浏览器加密传输服务、Google Play 的 Android FTP 应用「FileBeam: WiFi FTP File Server」、App Store 的「FileBeam – Local Share」及 GitHub 上的同名开源项目无关。
 
 ---
 
